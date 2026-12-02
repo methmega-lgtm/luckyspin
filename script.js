@@ -10,7 +10,7 @@ const TARGET = 100000;
 const DAILY_LIMIT = 3;
 
 // Replace with your actual Telegram bot link.
-const BOT_LINK = "https://t.me/LuckySpinRewardappBot";
+const BOT_LINK = "https://t.me/luckySpinRewardappbot";
 
 const rewards = [100, 500, 100, 500, 100];
 
