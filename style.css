@@ -1,0 +1,241 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #f5c75b;
+    --dark: #09090d;
+    --card: #15151d;
+    --muted: #9999a8;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 480px;
+    margin: auto;
+    padding: 18px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+header h2 {
+    color: var(--gold);
+    font-size: 23px;
+}
+
+.balance {
+    background: #252016;
+    border: 1px solid #655022;
+    padding: 10px 15px;
+    border-radius: 30px;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.prize-card,
+.spin-section,
+.invite-card,
+.history-card {
+    background: linear-gradient(145deg, #1c1c25, #101017);
+    border: 1px solid #373021;
+    border-radius: 24px;
+    padding: 22px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    background: #332815;
+    color: var(--gold);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.phone {
+    font-size: 85px;
+    margin: 20px 0;
+    filter: drop-shadow(0 0 22px #b8863b66);
+}
+
+h1 {
+    color: var(--gold);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.progress {
+    height: 10px;
+    background: #33333d;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0 10px;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #a66c18, #ffe29a);
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+button {
+    width: 100%;
+    border: none;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ffe39a, #d39a2d);
+    color: #161008;
+    box-shadow: 0 5px 20px #d39a2d22;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    background: #30303b;
+    color: #888894;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.wheel-container {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1;
+    margin: 30px auto;
+}
+
+#wheel {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 7px solid var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 30px #e7b64b44;
+    transition: transform 4s cubic-bezier(0.12, 0.75, 0.12, 1);
+}
+
+.pointer {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 16px solid transparent;
+    border-right: 16px solid transparent;
+    border-top: 38px solid #ffe29a;
+    z-index: 10;
+    filter: drop-shadow(0 3px 3px #0008);
+}
+
+.wheel-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, #ffe7a1, #ad761e);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #231800;
+    font-size: 13px;
+    font-weight: bold;
+    border: 3px solid #ffdf88;
+    box-shadow: 0 0 15px #0008;
+}
+
+#result {
+    color: var(--gold);
+    min-height: 28px;
+}
+
+#spinCount {
+    margin-top: 12px;
+}
+
+#timer {
+    color: var(--gold);
+    margin: 5px 0;
+}
+
+.invite-icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.invite-card h1 {
+    margin-top: 12px;
+}
+
+small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.history-card {
+    text-align: left;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #30303b;
+    font-size: 14px;
+}
+
+.history-item span {
+    color: var(--gold);
+}
+
+#history {
+    margin-top: 15px;
+    color: var(--muted);
+}
+
+footer {
+    text-align: center;
+    color: #666675;
+    padding: 15px;
+    font-size: 12px;
+}
