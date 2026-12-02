@@ -284,3 +284,15 @@ updateUI();
 updateTimer();
 
 setInterval(updateTimer, 1000);
+
+// Monetag In-App Ads
+show_12399710({
+    type: 'inApp',
+    inAppSettings: {
+        frequency: 2,
+        capping: 0.1,
+        interval: 30,
+        timeout: 5,
+        everyPage: false
+    }
+});
